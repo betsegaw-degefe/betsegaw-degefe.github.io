@@ -4,19 +4,51 @@ import { siteConfig } from "../config";
 const hasCaseStudies = siteConfig.caseStudies && siteConfig.caseStudies.length > 0;
 const hasExperience = siteConfig.experience && siteConfig.experience.length > 0;
 const hasEducation = siteConfig.education && siteConfig.education.length > 0;
+
+const links = [
+  { href: "/#about", label: "About", show: true },
+  { href: "/#case-studies", label: "Case studies", show: hasCaseStudies },
+  { href: "/#experience", label: "Experience", show: hasExperience },
+  { href: "/#education", label: "Education", show: hasEducation },
+].filter((link) => link.show);
 ---
 
 <header id="header" class="topbar">
   <div class="wrap">
     <a class="brand" href="/#top">{siteConfig.name}</a>
     <nav class="topnav" aria-label="Sections">
-      <a href="/#about">About</a>
-      {hasCaseStudies && <a href="/#case-studies">Case studies</a>}
-      {hasExperience && <a href="/#experience">Experience</a>}
-      {hasEducation && <a href="/#education">Education</a>}
+      {links.map((link) => <a href={link.href}>{link.label}</a>)}
     </nav>
     {siteConfig.cv && (
-      <a class="btn btn-solid" href={siteConfig.cv} download>Download CV</a>
+      <a class="btn btn-solid topbar-cv" href={siteConfig.cv} download>Download CV</a>
     )}
+    <!-- Phones: a native disclosure, so it also works without JavaScript -->
+    <details class="menu" id="mobile-menu">
+      <summary aria-label="Menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path class="icon-open" d="M4 6h16M4 12h16M4 18h16" />
+          <path class="icon-close" d="M18 6 6 18M6 6l12 12" />
+        </svg>
+      </summary>
+      <nav class="menu-panel" aria-label="Sections">
+        {links.map((link) => <a href={link.href}>{link.label}</a>)}
+        {siteConfig.cv && <a href={siteConfig.cv} download>Download CV</a>}
+      </nav>
+    </details>
   </div>
 </header>
+
+<script>
+  const menu = document.querySelector<HTMLDetailsElement>("#mobile-menu");
+  document.addEventListener("click", (event) => {
+    const target = event.target as Element;
+    // Close after choosing a link, or when clicking outside the menu
+    if (menu?.open && (!menu.contains(target) || target.closest("a"))) menu.open = false;
+  });
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && menu?.open) {
+      menu.open = false;
+      menu.querySelector("summary")?.focus();
+    }
+  });
+</script>

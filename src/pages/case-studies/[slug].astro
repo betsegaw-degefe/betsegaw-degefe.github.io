@@ -19,7 +19,7 @@ const { study } = Astro.props as { study: CaseStudy };
   description={study.summary}
 >
   <Header />
-  <main class="study">
+  <main id="main" tabindex="-1" class="study">
     <div class="wrap band">
       <a class="back" href="/#case-studies"><span aria-hidden="true">←</span> All case studies</a>
 

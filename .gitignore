@@ -22,3 +22,14 @@ pnpm-debug.log*
 
 # jetbrains setting folder
 .idea/
+
+# Claude Code machine-specific settings
+.claude/settings.local.json
+
+# Impeccable design tooling (reinstall with: npx impeccable install)
+.claude/skills/impeccable/
+.claude/agents/impeccable-*.md
+.github/skills/impeccable/
+.github/agents/impeccable-*.agent.md
+.github/hooks/impeccable.json
+.impeccable/

@@ -20,7 +20,7 @@ export const siteConfig = {
     { value: "100+", label: "health facilities feeding one central repository" },
     { value: "100K+", label: "patient records consolidated for national reporting" },
     { value: "5+", label: "blockchains with transfers, custody and monitoring" },
-    { value: "25%", label: "faster hot paths on a fintech platform" },
+    { value: "25%", label: "improved throughput of hot paths on a fintech platform" },
   ],
   skillGroups: [
     { name: "Languages", skills: ["TypeScript", "Java", "C#"] },
