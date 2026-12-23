@@ -1,0 +1,14 @@
+---
+import { siteConfig } from "../config";
+const highlights = siteConfig.highlights ?? [];
+---
+
+{highlights.length > 0 && (
+  <section class="figs" aria-label="Key figures">
+    <div class="wrap">
+      {highlights.map((h) => (
+        <div class="fig"><b>{h.value}</b><span>{h.label}</span></div>
+      ))}
+    </div>
+  </section>
+)}
