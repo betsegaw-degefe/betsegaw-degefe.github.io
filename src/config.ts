@@ -13,23 +13,22 @@ export const siteConfig = {
   },
   aboutMe:
     "Frontend and backend engineer with 6+ years building integration-heavy systems in regulated domains: national health information exchange (HL7 FHIR, OpenMRS) and fintech (KYC/AML onboarding, crypto custody on AWS). I led end-to-end delivery of Ethiopia's Shared Health Record integration and engineered the Central Data Repository client that aggregates 100K+ patient records from 100+ health facilities. I work mainly in Node.js/TypeScript (NestJS) and Java (Spring), with a focus on event-driven and microservice architecture, DDD/CQRS, and CI/CD.",
-  skills: [
-    "TypeScript",
-    "Java",
-    "C#",
-    "Node.js / NestJS",
-    "Spring Boot",
-    "HL7 FHIR",
-    "AWS",
-    "GCP / BigQuery",
-    "Kafka",
-    "PostgreSQL",
-    "Docker / Kubernetes",
-    "Microservices",
-    "DDD / CQRS",
-    "OAuth2 / mTLS",
-    "GitHub Actions",
-    "React",
+  tagline:
+    "I build integration-heavy systems in regulated domains: national health information exchange (HL7 FHIR, OpenMRS) and fintech (KYC/AML onboarding, crypto custody on AWS).",
+  // Key figures shown in the band under the hero
+  highlights: [
+    { value: "100+", label: "health facilities feeding one central repository" },
+    { value: "100K+", label: "patient records consolidated for national reporting" },
+    { value: "5+", label: "blockchains with transfers, custody and monitoring" },
+    { value: "25%", label: "faster hot paths on a fintech platform" },
+  ],
+  skillGroups: [
+    { name: "Languages", skills: ["TypeScript", "Java", "C#"] },
+    { name: "Backend", skills: ["Node.js / NestJS", "Spring Boot", "Kafka", "PostgreSQL"] },
+    { name: "Health data", skills: ["HL7 FHIR"] },
+    { name: "Cloud and delivery", skills: ["AWS", "GCP / BigQuery", "Docker / Kubernetes", "GitHub Actions"] },
+    { name: "Architecture and security", skills: ["Microservices", "DDD / CQRS", "OAuth2 / mTLS"] },
+    { name: "Frontend", skills: ["React"] },
   ],
   caseStudies: [
     {
