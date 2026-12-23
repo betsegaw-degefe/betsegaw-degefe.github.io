@@ -39,7 +39,7 @@ A frontend and backend engineer who builds integration-heavy systems in regulate
 ## Evidence on Hand
 
 - Four case studies in `src/config.ts`: Ethiopia's Shared Health Record integration, the Central Data Repository client, digital-asset operations on AWS, and a fintech KYC/AML onboarding platform.
-- Stated figures: 6+ years of experience; 100K+ patient records from 100+ health facilities; more than 5 blockchains; 25% better hot-path throughput; 60% shorter key report and lookup times.
+- Stated figures: 7+ years of experience; 100K+ patient records from 100+ health facilities; more than 5 blockchains; 25% better hot-path throughput; 60% shorter key report and lookup times.
 - Work history from 2019 onward and a B.Sc. in Computer Science, in `src/config.ts`.
 - The site content holds no testimonials, client logos, press, or product screenshots. Do not fabricate them.
 

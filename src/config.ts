@@ -12,7 +12,7 @@ export const siteConfig = {
     github: "https://github.com/betsegaw-degefe",
   },
   aboutMe:
-    "Frontend and backend engineer with 6+ years building integration-heavy systems in regulated domains: national health information exchange (HL7 FHIR, OpenMRS) and fintech (KYC/AML onboarding, crypto custody on AWS). I led end-to-end delivery of Ethiopia's Shared Health Record integration and engineered the Central Data Repository client that aggregates 100K+ patient records from 100+ health facilities. I work mainly in Node.js/TypeScript (NestJS) and Java (Spring), with a focus on event-driven and microservice architecture, DDD/CQRS, and CI/CD.",
+    "Frontend and backend engineer with 7+ years building integration-heavy systems in regulated domains: national health information exchange (HL7 FHIR, OpenMRS) and fintech (KYC/AML onboarding, crypto custody on AWS). I led end-to-end delivery of Ethiopia's Shared Health Record integration and engineered the Central Data Repository client that aggregates 100K+ patient records from 100+ health facilities. I work mainly in Node.js/TypeScript (NestJS) and Java (Spring), with a focus on event-driven and microservice architecture, DDD/CQRS, and CI/CD.",
   tagline:
     "I build integration-heavy systems in regulated domains: national health information exchange (HL7 FHIR, OpenMRS) and fintech (KYC/AML onboarding, crypto custody on AWS).",
   // Key figures shown in the band under the hero
